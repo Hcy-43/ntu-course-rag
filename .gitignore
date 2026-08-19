@@ -1,0 +1,8 @@
+.env
+*.env
+.conda/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+data-processing/課程大綱.json
